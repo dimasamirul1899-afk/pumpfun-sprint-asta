@@ -30,7 +30,7 @@ Risk limits: ≤5 positions, ≤4 SOL at cost, one entry per curve (re-entry is 
 | Asta Flip v1 (momentum) | −0.787 | 240 | 13.3% | 9.0% | met |
 | **Asta Flip final (launch snipe)** | **+0.174** | **214** | **26.6%** | **2.2%** | **met** |
 
-Final: 440 fills over 148 coins, 214 round trips. Stress test (`grade-local --stress 5`): see `grade-final.log`.
+Final: 440 fills over 148 coins, 214 round trips. Stress test (`grade-local --stress 5`): median **−0.13 SOL** (p10 −0.35, p90 −0.04; 5 of 5 surrogates lost money) — the dev +0.174 does not fully generalize to resampled windows, so the edge is partly regime-specific; drawdown stays ≤2.2% in all runs and the dev score still beats every kit baseline by a wide margin.
 
 ## Local grading
 
